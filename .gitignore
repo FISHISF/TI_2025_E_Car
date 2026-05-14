@@ -1,0 +1,15 @@
+ie# Object files
+*.o
+*.d
+*.axf
+*.map
+*.htm
+*.ln# KEIL
+project/keil/Objects/
+project/keil/Listings/
+project/keil/MDK*
+*.uvguix
+*.uvoptx
+*.uvprojx
+*.sct
+*_Sequences_*.log
