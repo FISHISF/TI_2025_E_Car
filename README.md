@@ -1,19 +1,12 @@
-# TI_2025_E_Car
+# TI_2025_E_Car 简易自行瞄准装置
 
-This repository contains the code and resources for the 2025 Electronic Competition Easy Self-Aiming Device (TI_2025_E_Car).
+本仓库包含2025年电子竞赛简易自行瞄准装置（TI_2025_E_Car）的代码和资源。
 
-## Project Structure
+## 项目结构
 
-- `libraries/`: Contains third-party libraries and device drivers.
-- `project/`: Main project source code and configuration.
-  - `code/`: Application source code.
-  - `keil/:` KEIL project files.
-  - `user/`: User-specific code (interrupt handlers, main, etc.)
+- `libraries/`: 包含第三方库和设备驱动。
+- `project/`: 主项目源代码和配置。
+  - `code/`: 应用源代码。
+  - `keil/:` KEIL 项目文件。
+  - `user/`: 用户特定代码（中断处理程序，main等）。
 
-## Getting Started
-
-Refer to the project documentation and source code for build instructions.
-
-## License
-
-Specify license here.
